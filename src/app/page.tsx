@@ -93,15 +93,15 @@ export default function LandingPage() {
       buttonAnimation="slide-up"
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-bathroom-design-with-modern-fixtures-marble-generated-by-ai_188544-21598.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-bathroom-design-with-modern-fixtures-marble-generated-by-ai_188544-21598.jpg?_wi=1",
           imageAlt: "Luxury modern bathroom interior design with elegant white marble.",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-champoos-bucket-with-green-plants-bath_181624-29114.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-champoos-bucket-with-green-plants-bath_181624-29114.jpg?_wi=1",
           imageAlt: "Contemporary bathroom with sleek design and a close-up of a designer faucet.",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-bathroom-with-small-space-contemporary-decor_23-2150836587.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-bathroom-with-small-space-contemporary-decor_23-2150836587.jpg?_wi=1",
           imageAlt: "Spacious luxury shower enclosure with rain shower head and elegant tiles.",
         },
         {
@@ -165,7 +165,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/male-hand-holding-electro-thermometer_1303-21822.jpg",
             imageAlt: "Modern smart toilet with bidet features and digital display.",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-bathroom-design-with-modern-fixtures-marble-generated-by-ai_188544-21598.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-bathroom-design-with-modern-fixtures-marble-generated-by-ai_188544-21598.jpg?_wi=2",
           imageAlt: "digital rendering modern smart shower system",
         },
         {
@@ -179,7 +179,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/empty-white-bathtub-decoration-interior_74190-8398.jpg",
             imageAlt: "Luxury bathtub with a smart control panel and elegant design.",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-champoos-bucket-with-green-plants-bath_181624-29114.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-champoos-bucket-with-green-plants-bath_181624-29114.jpg?_wi=2",
           imageAlt: "digital rendering modern smart shower system",
         },
         {
@@ -193,7 +193,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/modern-brewery-factory-interior-pipe-lines-other-equipment-tool-plant-workshop-industrial-background-metal-pipes-closeup-industrial-plant-inside-view-maze-pipes-background_645730-825.jpg",
             imageAlt: "High-pressure water pump for commercial building plumbing system.",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/modern-bathroom-with-small-space-contemporary-decor_23-2150836587.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/modern-bathroom-with-small-space-contemporary-decor_23-2150836587.jpg?_wi=2",
           imageAlt: "digital rendering modern smart shower system",
         },
       ]}

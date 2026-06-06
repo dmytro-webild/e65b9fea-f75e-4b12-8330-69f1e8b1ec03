@@ -182,20 +182,20 @@ export default function LandingPage() {
       useInvertedBackground={true}
       testimonials={[
         {
-          id: "1",          name: "Priya Sharma",          role: "Architect",          company: "Design & Build Associates",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/older-woman-with-blueprints_1149-1156.jpg",          imageAlt: "Priya Sharma, Architect"},
+          id: "1",          name: "Priya Sharma",          role: "Architect",          company: "Design & Build Associates",          rating: 5
+        },
         {
-          id: "2",          name: "Rahul Kapoor",          role: "Contractor",          company: "Kolkata Builders Ltd.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/successful-architect-with-safety-helmet_23-2148242912.jpg",          imageAlt: "Rahul Kapoor, Contractor"},
+          id: "2",          name: "Rahul Kapoor",          role: "Contractor",          company: "Kolkata Builders Ltd.",          rating: 5
+        },
         {
-          id: "3",          name: "Ananya Ghosh",          role: "Homeowner",          company: "Private Residence",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-lady-poses-before-dark-wooden-windows_8353-465.jpg",          imageAlt: "Ananya Ghosh, Homeowner"},
+          id: "3",          name: "Ananya Ghosh",          role: "Homeowner",          company: "Private Residence",          rating: 5
+        },
         {
-          id: "4",          name: "Vikram Singh",          role: "Interior Designer",          company: "Opulent Spaces Studio",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/female-graphic-artist-sketching-her-studio-working-laptop-reading-magazine-inspiration-creative-professional_197531-30732.jpg",          imageAlt: "Vikram Singh, Interior Designer"},
+          id: "4",          name: "Vikram Singh",          role: "Interior Designer",          company: "Opulent Spaces Studio",          rating: 5
+        },
         {
-          id: "5",          name: "Dr. Rina Das",          role: "Business Owner",          company: "The Grand Hotel",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/friendly-successful-business-woman-posing-with-arms-crossed_74855-2813.jpg",          imageAlt: "Dr. Rina Das, Business Owner"},
+          id: "5",          name: "Dr. Rina Das",          role: "Business Owner",          company: "The Grand Hotel",          rating: 5
+        },
       ]}
       kpiItems={[
         {
